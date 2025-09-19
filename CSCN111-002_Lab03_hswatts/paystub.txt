@@ -1,0 +1,14 @@
+=======================================
+            The Novel Blend Co.
+             Employee Paystub
+=======================================
+
+Employee Name:                Olivia Parker 
+Gross Pay:                   $1166.67
+
+Deductions:        
+Federal Tax:               -$140.00
+State Tax:                  -$35.58
+Social Security Tax:        -$72.33
+Medicare:                   -$16.92
+Net Pay:                     $901.83
